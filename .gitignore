@@ -1,0 +1,4 @@
+__pycache__/
+.makefun/bundle-discovery.json
+.makefun/artifacts/
+.makefun/output-test-*/
